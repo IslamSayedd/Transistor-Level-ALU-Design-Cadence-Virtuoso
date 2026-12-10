@@ -114,11 +114,11 @@ The MSB of `sel` chooses between the arithmetic and logic outputs. The lower 3 b
 
 Circuit-level simulation at the stated conditions (65 nm, 1.2 V, 5 pF load):
 
-| Metric | Condition | Result |
-|--------|-----------|--------|
-| Worst-case propagation delay | Worst-case operation and input transition | *fill in* |
-| Maximum operating frequency | From the worst-case delay | *fill in* |
-| Power consumption | At maximum frequency | *fill in* |
+| Metric | Condition |
+|--------|-----------|
+| Worst-case propagation delay | Worst-case operation and input transition |
+| Maximum operating frequency | From the worst-case delay |
+| Power consumption | At maximum frequency |
 
 *Add the waveforms (HDL simulation and circuit-level simulation) and the corner or operation that gave the worst-case delay.*
 
@@ -179,18 +179,7 @@ Open the Cadence library in `cadence/`, load the schematic and run the saved sim
 
 ---
 
-## 👥 Team
-
-| Name | Email |
-|------|-------|
-| *Member 1* | *email* |
-| *Member 2* | *email* |
-| *Member 3* | *email* |
 
 **Course:** ECE 316, Digital Circuit Design (Spring 2025) · **Instructor:** Prof. Sameh A. Ibrahim
 
----
 
-## 📜 License
-
-Developed for educational purposes. Add a license before making the repository public.
