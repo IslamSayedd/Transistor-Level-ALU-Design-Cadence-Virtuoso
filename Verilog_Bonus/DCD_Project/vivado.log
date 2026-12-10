@@ -1,0 +1,480 @@
+#-----------------------------------------------------------
+# Vivado v2018.2 (64-bit)
+# SW Build 2258646 on Thu Jun 14 20:03:12 MDT 2018
+# IP Build 2256618 on Thu Jun 14 22:10:49 MDT 2018
+# Start of session at: Mon May 19 17:16:20 2025
+# Process ID: 12656
+# Current directory: C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/DCD_Project
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent7584 C:\Users\Lenovo\Downloads\University\Semester_8\DCD\Project\Verilog_Files\DCD_Project\DCD_Project.xpr
+# Log file: C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/DCD_Project/vivado.log
+# Journal file: C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/DCD_Project\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/DCD_Project/DCD_Project.xpr
+INFO: [ProjectBase 1-489] The host OS only allows 260 characters in a normal path. The project is stored in a path with more than 80 characters. If you experience issues with IP, Block Designs, or files not being found, please consider moving the project to a location with a shorter path. Alternately consider using the OS subst command to map part of the path to a drive letter.
+Current project path is 'C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/DCD_Project'
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2018.2/data/ip'.
+update_compile_order -fileset sources_1
+add_files -norecurse {C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/logic_unit.v C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/arith_unit.v C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/D_flipflop.v}
+update_compile_order -fileset sources_1
+synth_design -rtl -name rtl_1
+Command: synth_design -rtl -name rtl_1
+Starting synth_design
+Using part: xc7a35ticpg236-1L
+Top: ALU_DUT
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 990.047 ; gain = 80.379
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ALU_DUT' [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/ALU_DUT.v:1]
+	Parameter N1 bound to: 4 - type: integer 
+	Parameter N2 bound to: 8 - type: integer 
+INFO: [Synth 8-6157] synthesizing module 'arith_unit' [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/arith_unit.v:1]
+INFO: [Synth 8-226] default block is never used [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/arith_unit.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'arith_unit' (1#1) [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/arith_unit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'logic_unit' [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/logic_unit.v:1]
+INFO: [Synth 8-226] default block is never used [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/logic_unit.v:7]
+INFO: [Synth 8-6155] done synthesizing module 'logic_unit' (2#1) [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/logic_unit.v:1]
+INFO: [Synth 8-6157] synthesizing module 'D_flipflop' [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/D_flipflop.v:1]
+	Parameter n bound to: 4 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'D_flipflop' (3#1) [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/D_flipflop.v:1]
+INFO: [Synth 8-6157] synthesizing module 'D_flipflop__parameterized0' [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/D_flipflop.v:1]
+	Parameter n bound to: 8 - type: integer 
+INFO: [Synth 8-6155] done synthesizing module 'D_flipflop__parameterized0' (3#1) [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/D_flipflop.v:1]
+INFO: [Synth 8-6155] done synthesizing module 'ALU_DUT' (4#1) [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/ALU_DUT.v:1]
+WARNING: [Synth 8-3331] design logic_unit has unconnected port clk
+WARNING: [Synth 8-3331] design logic_unit has unconnected port rst
+WARNING: [Synth 8-3331] design logic_unit has unconnected port sel[3]
+WARNING: [Synth 8-3331] design arith_unit has unconnected port clk
+WARNING: [Synth 8-3331] design arith_unit has unconnected port rst
+WARNING: [Synth 8-3331] design arith_unit has unconnected port sel[3]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1032.445 ; gain = 122.777
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1032.445 ; gain = 122.777
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 1032.445 ; gain = 122.777
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7a35ticpg236-1L
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+Finished Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:23 ; elapsed = 00:00:29 . Memory (MB): peak = 1416.633 ; gain = 506.965
+16 Infos, 6 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:23 ; elapsed = 00:00:29 . Memory (MB): peak = 1416.633 ; gain = 506.965
+update_compile_order -fileset sources_1
+update_compile_order -fileset sources_1
+refresh_design
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1433.902 ; gain = 8.965
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ALU_DUT' [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/ALU_DUT.v:1]
+	Parameter N1 bound to: 4 - type: integer 
+	Parameter N2 bound to: 8 - type: integer 
+INFO: [Synth 8-226] default block is never used [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/ALU_DUT.v:30]
+INFO: [Synth 8-6155] done synthesizing module 'ALU_DUT' (1#1) [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/ALU_DUT.v:1]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1475.148 ; gain = 50.211
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1475.148 ; gain = 50.211
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1475.148 ; gain = 50.211
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+Finished Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+refresh_design: Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 1475.148 ; gain = 50.211
+refresh_design
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:01 ; elapsed = 00:00:02 . Memory (MB): peak = 1475.148 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ALU_DUT' [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/ALU_DUT.v:1]
+	Parameter N1 bound to: 4 - type: integer 
+	Parameter N2 bound to: 8 - type: integer 
+INFO: [Synth 8-226] default block is never used [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/ALU_DUT.v:25]
+INFO: [Synth 8-6155] done synthesizing module 'ALU_DUT' (1#1) [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/ALU_DUT.v:1]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1489.461 ; gain = 14.312
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1489.461 ; gain = 14.312
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:02 ; elapsed = 00:00:02 . Memory (MB): peak = 1489.461 ; gain = 14.312
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+Finished Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+reset_run synth_1
+launch_runs synth_1 -jobs 6
+[Mon May 19 17:57:23 2025] Launched synth_1...
+Run output will be captured here: C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/DCD_Project/DCD_Project.runs/synth_1/runme.log
+launch_runs impl_1 -jobs 6
+[Mon May 19 17:58:18 2025] Launched impl_1...
+Run output will be captured here: C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/DCD_Project/DCD_Project.runs/impl_1/runme.log
+close_design
+open_run impl_1
+INFO: [Netlist 29-17] Analyzing 18 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.070 . Memory (MB): peak = 1908.527 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.070 . Memory (MB): peak = 1908.527 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+open_run: Time (s): cpu = 00:00:10 ; elapsed = 00:00:13 . Memory (MB): peak = 1949.695 ; gain = 460.234
+set_property mark_debug true [get_nets [list {A_IBUF[0]} {A_IBUF[1]} {B_IBUF[1]} {B_IBUF[2]} clk_IBUF {sel_IBUF[0]} {sel_IBUF[1]} {Y_OBUF[0]} {Y_OBUF[1]} {Y_OBUF[2]} {Y_OBUF[3]} {Y_OBUF[5]} {A_IBUF[2]} {A_IBUF[3]} {B_IBUF[0]} {B_IBUF[3]} {sel_IBUF[2]} {sel_IBUF[3]} {Y_OBUF[4]} {Y_OBUF[6]} {Y_OBUF[7]} rst_IBUF]]
+set_property target_constrs_file C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc [current_fileset -constrset]
+save_constraints -force
+reset_run synth_1
+launch_runs synth_1 -jobs 6
+[Mon May 19 18:09:57 2025] Launched synth_1...
+Run output will be captured here: C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/DCD_Project/DCD_Project.runs/synth_1/runme.log
+close_design
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a35ticpg236-1L
+INFO: [Netlist 29-17] Analyzing 18 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+Finished Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+create_debug_core u_ila_0 ila
+set_property C_DATA_DEPTH 1024 [get_debug_cores u_ila_0]
+set_property C_TRIGIN_EN false [get_debug_cores u_ila_0]
+set_property C_TRIGOUT_EN false [get_debug_cores u_ila_0]
+set_property C_ADV_TRIGGER false [get_debug_cores u_ila_0]
+set_property C_INPUT_PIPE_STAGES 0 [get_debug_cores u_ila_0]
+set_property C_EN_STRG_QUAL false [get_debug_cores u_ila_0]
+set_property ALL_PROBE_SAME_MU true [get_debug_cores u_ila_0]
+set_property ALL_PROBE_SAME_MU_CNT 1 [get_debug_cores u_ila_0]
+set_property port_width 1 [get_debug_ports u_ila_0/clk]
+connect_debug_port u_ila_0/clk [get_nets [list clk_IBUF_BUFG ]]
+set_property port_width 4 [get_debug_ports u_ila_0/probe0]
+set_property PROBE_TYPE DATA [get_debug_ports u_ila_0/probe0]
+connect_debug_port u_ila_0/probe0 [get_nets [list {B_IBUF[0]} {B_IBUF[1]} {B_IBUF[2]} {B_IBUF[3]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 8 [get_debug_ports u_ila_0/probe1]
+set_property PROBE_TYPE DATA [get_debug_ports u_ila_0/probe1]
+connect_debug_port u_ila_0/probe1 [get_nets [list {Y_OBUF[0]} {Y_OBUF[1]} {Y_OBUF[2]} {Y_OBUF[3]} {Y_OBUF[4]} {Y_OBUF[5]} {Y_OBUF[6]} {Y_OBUF[7]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 4 [get_debug_ports u_ila_0/probe2]
+set_property PROBE_TYPE DATA [get_debug_ports u_ila_0/probe2]
+connect_debug_port u_ila_0/probe2 [get_nets [list {A_IBUF[0]} {A_IBUF[1]} {A_IBUF[2]} {A_IBUF[3]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 4 [get_debug_ports u_ila_0/probe3]
+set_property PROBE_TYPE DATA [get_debug_ports u_ila_0/probe3]
+connect_debug_port u_ila_0/probe3 [get_nets [list {sel_IBUF[0]} {sel_IBUF[1]} {sel_IBUF[2]} {sel_IBUF[3]} ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe4]
+set_property PROBE_TYPE TRIGGER [get_debug_ports u_ila_0/probe4]
+connect_debug_port u_ila_0/probe4 [get_nets [list clk_IBUF ]]
+create_debug_port u_ila_0 probe
+set_property port_width 1 [get_debug_ports u_ila_0/probe5]
+set_property PROBE_TYPE DATA [get_debug_ports u_ila_0/probe5]
+connect_debug_port u_ila_0/probe5 [get_nets [list rst_IBUF ]]
+report_utilization -name utilization_1
+report_utilization: Time (s): cpu = 00:00:01 ; elapsed = 00:00:01 . Memory (MB): peak = 1968.145 ; gain = 0.000
+report_methodology -name ultrafast_methodology_1 -checks {PDRC-204 PDRC-190 TIMING-43 TIMING-42 TIMING-41 TIMING-40 TIMING-39 TIMING-38 TIMING-37 TIMING-36 TIMING-35 TIMING-34 TIMING-33 TIMING-32 TIMING-31 TIMING-30 TIMING-29 TIMING-28 TIMING-27 TIMING-26 TIMING-25 TIMING-24 TIMING-23 TIMING-22 TIMING-21 TIMING-20 TIMING-19 TIMING-18 TIMING-17 TIMING-16 TIMING-15 TIMING-14 TIMING-13 TIMING-12 TIMING-11 TIMING-10 TIMING-9 TIMING-8 TIMING-7 TIMING-6 TIMING-5 TIMING-4 TIMING-3 TIMING-2 TIMING-1 XDCV-2 XDCV-1 XDCH-2 XDCH-1 XDCC-8 XDCC-7 XDCC-6 XDCC-5 XDCC-4 XDCC-3 XDCC-2 XDCC-1 XDCB-5 XDCB-4 XDCB-3 XDCB-2 XDCB-1 CLKC-54 CLKC-53 CLKC-9 CLKC-5 CLKC-38 CLKC-37 CLKC-36 CLKC-35 CLKC-4 CLKC-18 CLKC-3 CLKC-2 CLKC-1 REQP-1959 LUTAR-1 HPDR-1 NTCN-1 CKLD-2 CKLD-1 DPIR-1 CKBF-1 SYNTH-14 SYNTH-13 SYNTH-12 SYNTH-11 SYNTH-10 SYNTH-9 SYNTH-16 SYNTH-15 SYNTH-6 SYNTH-5 SYNTH-4}
+Command: report_methodology -name ultrafast_methodology_1 -checks {PDRC-204 PDRC-190 TIMING-43 TIMING-42 TIMING-41 TIMING-40 TIMING-39 TIMING-38 TIMING-37 TIMING-36 TIMING-35 TIMING-34 TIMING-33 TIMING-32 TIMING-31 TIMING-30 TIMING-29 TIMING-28 TIMING-27 TIMING-26 TIMING-25 TIMING-24 TIMING-23 TIMING-22 TIMING-21 TIMING-20 TIMING-19 TIMING-18 TIMING-17 TIMING-16 TIMING-15 TIMING-14 TIMING-13 TIMING-12 TIMING-11 TIMING-10 TIMING-9 TIMING-8 TIMING-7 TIMING-6 TIMING-5 TIMING-4 TIMING-3 TIMING-2 TIMING-1 XDCV-2 XDCV-1 XDCH-2 XDCH-1 XDCC-8 XDCC-7 XDCC-6 XDCC-5 XDCC-4 XDCC-3 XDCC-2 XDCC-1 XDCB-5 XDCB-4 XDCB-3 XDCB-2 XDCB-1 CLKC-54 CLKC-53 CLKC-9 CLKC-5 CLKC-38 CLKC-37 CLKC-36 CLKC-35 CLKC-4 CLKC-18 CLKC-3 CLKC-2 CLKC-1 REQP-1959 LUTAR-1 HPDR-1 NTCN-1 CKLD-2 CKLD-1 DPIR-1 CKBF-1 SYNTH-14 SYNTH-13 SYNTH-12 SYNTH-11 SYNTH-10 SYNTH-9 SYNTH-16 SYNTH-15 SYNTH-6 SYNTH-5 SYNTH-4}
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [DRC 23-133] Running Methodology with 2 threads
+report_methodology completed successfully
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: min_max, Timing Stage: Requireds.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+save_constraints
+reset_run synth_1
+launch_runs impl_1 -jobs 6
+WARNING: [Project 1-478] Design 'synth_1' is stale and will not be used when launching 'impl_1'
+[Mon May 19 18:19:07 2025] Launched synth_1...
+Run output will be captured here: C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/DCD_Project/DCD_Project.runs/synth_1/runme.log
+[Mon May 19 18:19:07 2025] Launched impl_1...
+Run output will be captured here: C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/DCD_Project/DCD_Project.runs/impl_1/runme.log
+refresh_design
+INFO: [Netlist 29-17] Analyzing 18 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+Finished Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+refresh_design: Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 2045.996 ; gain = 8.199
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+close_design
+open_run impl_1
+INFO: [Netlist 29-17] Analyzing 95 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.305 . Memory (MB): peak = 2049.539 ; gain = 0.000
+Restored from archive | CPU: 1.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:01 ; elapsed = 00:00:00.305 . Memory (MB): peak = 2049.539 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 38 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRLC32E, SRL16E): 32 instances
+  RAM32M => RAM32M (RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMS32, RAMS32): 6 instances
+
+open_run: Time (s): cpu = 00:00:06 ; elapsed = 00:00:05 . Memory (MB): peak = 2049.539 ; gain = 0.000
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+close_design
+synth_design -rtl -name rtl_1
+Command: synth_design -rtl -name rtl_1
+Starting synth_design
+Using part: xc7a35ticpg236-1L
+Top: ALU_DUT
+---------------------------------------------------------------------------------
+Starting RTL Elaboration : Time (s): cpu = 00:00:03 ; elapsed = 00:00:03 . Memory (MB): peak = 2057.406 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'ALU_DUT' [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/ALU_DUT.v:1]
+	Parameter N1 bound to: 4 - type: integer 
+	Parameter N2 bound to: 8 - type: integer 
+INFO: [Synth 8-226] default block is never used [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/ALU_DUT.v:23]
+INFO: [Synth 8-6155] done synthesizing module 'ALU_DUT' (1#1) [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/ALU_DUT.v:1]
+---------------------------------------------------------------------------------
+Finished RTL Elaboration : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2057.406 ; gain = 0.000
+---------------------------------------------------------------------------------
+
+Report Check Netlist: 
++------+------------------+-------+---------+-------+------------------+
+|      |Item              |Errors |Warnings |Status |Description       |
++------+------------------+-------+---------+-------+------------------+
+|1     |multi_driven_nets |      0|        0|Passed |Multi driven nets |
++------+------------------+-------+---------+-------+------------------+
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2057.406 ; gain = 0.000
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 1 : Time (s): cpu = 00:00:04 ; elapsed = 00:00:04 . Memory (MB): peak = 2057.406 ; gain = 0.000
+---------------------------------------------------------------------------------
+INFO: [Project 1-570] Preparing netlist for logic optimization
+
+Processing XDC Constraints
+Initializing timing engine
+Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+WARNING: [Vivado 12-507] No nets matched 'A_IBUF[0]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:161]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:161]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'A_IBUF[1]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:162]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:162]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'B_IBUF[1]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:163]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:163]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'B_IBUF[2]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:164]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:164]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'clk_IBUF'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:165]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:165]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'sel_IBUF[0]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:166]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:166]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'sel_IBUF[1]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:167]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:167]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'Y_OBUF[0]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:168]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:168]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'Y_OBUF[1]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:169]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:169]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'Y_OBUF[2]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:170]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:170]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'Y_OBUF[3]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:171]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:171]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'Y_OBUF[5]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:172]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:172]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'A_IBUF[2]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:173]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:173]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'A_IBUF[3]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:174]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:174]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'B_IBUF[0]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:175]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:175]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'B_IBUF[3]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:176]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:176]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'sel_IBUF[2]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:177]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:177]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'sel_IBUF[3]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:178]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:178]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'Y_OBUF[4]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:179]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:179]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'Y_OBUF[6]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:180]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:180]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'Y_OBUF[7]'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:181]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:181]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+WARNING: [Vivado 12-507] No nets matched 'rst_IBUF'. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:182]
+CRITICAL WARNING: [Common 17-55] 'set_property' expects at least one object. [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc:182]
+Resolution: If [get_<value>] was used to populate the object, check to make sure this command returns at least one valid object.
+Finished Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+INFO: [Project 1-236] Implementation specific constraints were found while reading constraint file [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]. These constraints will be ignored for synthesis but will be used in implementation. Impacted constraints are listed in the file [.Xil/ALU_DUT_propImpl.xdc].
+Resolution: To avoid this warning, move constraints listed in [.Xil/ALU_DUT_propImpl.xdc] to another XDC file and exclude this new file from synthesis with the used_in_synthesis property (File Properties dialog in GUI) and re-run elaboration/synthesis.
+Completed Processing XDC Constraints
+
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+RTL Elaboration Complete:  : Time (s): cpu = 00:00:08 ; elapsed = 00:00:07 . Memory (MB): peak = 2078.809 ; gain = 21.402
+7 Infos, 22 Warnings, 22 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:08 ; elapsed = 00:00:07 . Memory (MB): peak = 2078.809 ; gain = 21.402
+reset_run synth_1
+launch_runs synth_1 -jobs 6
+[Mon May 19 18:42:10 2025] Launched synth_1...
+Run output will be captured here: C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/DCD_Project/DCD_Project.runs/synth_1/runme.log
+close_design
+open_run synth_1 -name synth_1
+Design is defaulting to impl run constrset: constrs_1
+Design is defaulting to synth run part: xc7a35ticpg236-1L
+INFO: [Netlist 29-17] Analyzing 18 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+Finished Parsing XDC File [C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/basys_master.xdc]
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+report_timing_summary -delay_type min_max -report_unconstrained -check_timing_verbose -max_paths 10 -input_pins -routable_nets -name timing_1
+INFO: [Timing 38-35] Done setting XDC timing constraints.
+INFO: [Timing 38-91] UpdateTimingParams: Speed grade: -1L, Delay Type: min_max.
+INFO: [Timing 38-191] Multithreading enabled for timing update using a maximum of 2 CPUs
+report_utilization -name utilization_1
+report_utilization: Time (s): cpu = 00:00:03 ; elapsed = 00:00:02 . Memory (MB): peak = 2115.469 ; gain = 0.000
+launch_runs impl_1 -jobs 6
+INFO: [Timing 38-480] Writing timing data to binary archive.
+Writing placer database...
+Writing XDEF routing.
+Writing XDEF routing logical nets.
+Writing XDEF routing special nets.
+Write XDEF Complete: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.074 . Memory (MB): peak = 2115.469 ; gain = 0.000
+[Mon May 19 18:47:20 2025] Launched impl_1...
+Run output will be captured here: C:/Users/Lenovo/Downloads/University/Semester_8/DCD/Project/Verilog_Files/DCD_Project/DCD_Project.runs/impl_1/runme.log
+close_design
+open_run impl_1
+INFO: [Netlist 29-17] Analyzing 95 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-479] Netlist was created with Vivado 2018.2
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Chipscope 16-324] Core: u_ila_0 UUID: 23e7d65a-79bc-59f7-bc47-406c1714dfae 
+INFO: [Timing 38-478] Restoring timing data from binary archive.
+INFO: [Timing 38-479] Binary timing data restore complete.
+INFO: [Project 1-856] Restoring constraints from binary archive.
+INFO: [Project 1-853] Binary constraint restore complete.
+Reading XDEF placement.
+Reading placer database...
+Reading XDEF routing.
+Read XDEF File: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.315 . Memory (MB): peak = 2115.469 ; gain = 0.000
+Restored from archive | CPU: 0.000000 secs | Memory: 0.000000 MB |
+Finished XDEF File Restore: Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.315 . Memory (MB): peak = 2115.469 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+  A total of 38 instances were transformed.
+  CFGLUT5 => CFGLUT5 (SRLC32E, SRL16E): 32 instances
+  RAM32M => RAM32M (RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMD32, RAMS32, RAMS32): 6 instances
+
+WARNING: [Timing 38-436] There are set_bus_skew constraint(s) in this design. Please run report_bus_skew to ensure that bus skew requirements are met.
+report_utilization -name utilization_1
+report_utilization: Time (s): cpu = 00:00:06 ; elapsed = 00:00:04 . Memory (MB): peak = 2115.469 ; gain = 0.000

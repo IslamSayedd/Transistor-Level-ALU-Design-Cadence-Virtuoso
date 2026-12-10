@@ -1,0 +1,16 @@
+#
+# Edit Lock-Stake file. CAUTION: Please do not change.
+#
+# Information about current Edit Lock Owner.
+#
+LockStakeVersion               1.1
+LoginName                      cadence
+HostName                       berkeley.localdomain
+ProcessIdentifier              1550
+ProcessCreationTime_UTC        1745148247
+ProcessCreationTime_Readable   Sun Apr 20 07:24:07 2025 EDT
+AppIdentifier                  OA File System Design Manager
+OSType                         unix
+ReasonForPlacingEditLock       OpenAccess edit lock
+FilePathUsedToEditLock         /home/cadence/tsmc65nm/alu_project/XNOR/schematic/sch.oa.cdslck
+TimeEditLocked                 Sun Apr 20 10:24:10 2025 EDT
